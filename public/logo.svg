@@ -1,0 +1,31 @@
+<svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Grazing Harmony emblem">
+  <g stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- outer ring -->
+    <circle cx="110" cy="110" r="96" stroke-width="1.5" opacity="0.55"/>
+    <circle cx="110" cy="110" r="88" stroke-width="2.5"/>
+
+    <!-- left laurel branch -->
+    <path d="M110 178 C 78 168, 60 142, 58 110" stroke-width="2"/>
+    <path d="M58 110 C 60 90, 70 78, 84 74" stroke-width="2"/>
+    <!-- left leaves -->
+    <path d="M75 158 c -14 -2, -22 -12, -22 -24 c 13 1, 22 11, 22 24 Z" fill="currentColor" stroke="none" opacity="0.92"/>
+    <path d="M65 132 c -13 -4, -19 -15, -17 -27 c 12 4, 19 15, 17 27 Z" fill="currentColor" stroke="none" opacity="0.92"/>
+    <path d="M62 104 c -11 -7, -13 -19, -8 -30 c 11 7, 13 19, 8 30 Z" fill="currentColor" stroke="none" opacity="0.92"/>
+
+    <!-- right laurel branch -->
+    <path d="M110 178 C 142 168, 160 142, 162 110" stroke-width="2"/>
+    <path d="M162 110 C 160 90, 150 78, 136 74" stroke-width="2"/>
+    <!-- right leaves -->
+    <path d="M145 158 c 14 -2, 22 -12, 22 -24 c -13 1, -22 11, -22 24 Z" fill="currentColor" stroke="none" opacity="0.92"/>
+    <path d="M155 132 c 13 -4, 19 -15, 17 -27 c -12 4, -19 15, -17 27 Z" fill="currentColor" stroke="none" opacity="0.92"/>
+    <path d="M158 104 c 11 -7, 13 -19, 8 -30 c -11 7, -13 19, -8 30 Z" fill="currentColor" stroke="none" opacity="0.92"/>
+
+    <!-- monogram G H -->
+    <path d="M104 86 c -10 0, -17 7, -17 18 c 0 11, 7 18, 17 18 c 7 0, 12 -3, 14 -8 l 0 -8 l -11 0" stroke-width="3"/>
+    <path d="M130 86 l 0 36 M130 104 l 16 0 M146 86 l 0 36" stroke-width="3" transform="translate(-6,0)"/>
+
+    <!-- small berries -->
+    <circle cx="92" cy="146" r="3.2" fill="currentColor" stroke="none"/>
+    <circle cx="128" cy="146" r="3.2" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

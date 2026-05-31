@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f5f0e8;
+  --burgundy: #6b2737;
+  --honey: #d4a574;
+  --charcoal: #2b2b2b;
+}
+
+html {
+  scroll-behavior: auto; /* GSAP drives scroll-sync; native smooth-scroll fights the scrub */
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--charcoal);
+  /* Prevent overscroll bounce on iOS revealing a non-cream gutter behind the sticky video */
+  overscroll-behavior-y: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--burgundy);
+  color: var(--cream);
+}
+
+/* Thin luxe scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(107, 39, 55, 0.35);
+  border-radius: 10px;
+  border: 3px solid var(--cream);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(107, 39, 55, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
